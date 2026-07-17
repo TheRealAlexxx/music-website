@@ -21,10 +21,4 @@ i made this because i like music and wanted to learn how websites work.
 - adding borders
 - adding links
 
-## progress
-
-started with just html and slowly added styling.
-
-still working on it :)
-
-made by alex
+ ## with <3 from alex
